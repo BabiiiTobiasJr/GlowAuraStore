@@ -1,0 +1,72 @@
+/* Thiết kế theo phong cách tối giản của MAC */
+.promo-selection-container {
+    padding: 40px;
+    font-family: 'Helvetica', 'Arial', sans-serif;
+    background-color: #fff;
+    color: #000;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 900;
+    margin-bottom: 50px;
+}
+
+/* Lưới hiển thị quà tặng */
+.promo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+/* Card sản phẩm/khuyến mãi */
+.promo-card {
+    border: 1px solid #e5e5e5;
+    padding: 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.promo-card:hover {
+    border-color: #000; /* Đổi màu viền khi di chuột qua */
+}
+
+.promo-card img {
+    max-width: 100%;
+    height: auto;
+    filter: grayscale(100%); /* Ảnh trắng đen nhẹ, sẽ rực rỡ khi hover */
+    transition: filter 0.3s ease;
+}
+
+.promo-card:hover img {
+    filter: grayscale(0%);
+}
+
+.promo-card p {
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin: 15px 0;
+}
+
+/* Nút bấm phong cách MAC */
+.promo-card button {
+    background-color: #000;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+.promo-card button:hover {
+    background-color: #333;
+}
